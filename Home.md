@@ -1,3 +1,1 @@
-HI 
-WELCOME TO THE REPO-5 WIKI PAGE !
-PROJECT MENTOR : M. SADIQ A.PACHAPURI 
+# hi welcome to repp j5 wiki  
